@@ -31,13 +31,17 @@ export function Header() {
     <>
       <header
         className={`sticky top-0 z-40 w-full transition-all duration-300 ${
-          isScrolled ? "bg-primary shadow-md" : "bg-primary"
+          isScrolled
+            ? "bg-white/95 backdrop-blur shadow-sm border-b border-blue-100"
+            : "bg-transparent"
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <Link href="/" className="flex-shrink-0">
-              <span className="text-xl font-bold text-primary-foreground">
+              <span className={`text-xl font-bold transition-colors ${
+                isScrolled ? "text-primary" : "text-white drop-shadow"
+              }`}>
                 HENDERSON
               </span>
             </Link>
@@ -48,7 +52,11 @@ export function Header() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="text-primary-foreground hover:text-accent transition-colors text-sm font-medium"
+                  className={`hover:text-accent transition-colors text-sm font-medium ${
+                    isScrolled
+                      ? "text-primary hover:text-blue-600"
+                      : "text-white hover:text-blue-100"
+                  }`}
                 >
                   {item.label}
                 </Link>
@@ -57,7 +65,9 @@ export function Header() {
 
             {/* 모바일 메뉴 버튼 */}
             <button
-              className="md:hidden text-primary-foreground hover:text-accent transition-colors"
+              className={`md:hidden transition-colors ${
+                isScrolled ? "text-primary" : "text-white"
+              }`}
               onClick={() => setIsOpen(!isOpen)}
               aria-label="메뉴 열기"
             >

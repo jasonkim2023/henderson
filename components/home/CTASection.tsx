@@ -2,7 +2,7 @@ import { KakaoButton } from "@/components/common/KakaoButton";
 
 export function CTASection() {
   return (
-    <section className="py-20 bg-primary text-primary-foreground">
+    <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 className="text-3xl sm:text-4xl font-bold mb-6">
           헨더슨 싱크볼로 완성된 주방을 경험하세요

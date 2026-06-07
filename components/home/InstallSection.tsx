@@ -11,7 +11,7 @@ const installMethods = [
       "프리미엄 느낌",
       "청소 용이",
     ],
-    color: "bg-gradient-to-br from-primary/90 to-primary",
+    color: "bg-gradient-to-br from-blue-600 to-blue-700",
   },
   {
     title: "인셋 (오버마운트)",
@@ -22,13 +22,13 @@ const installMethods = [
       "기존 주방 호환성 높음",
       "셀프 시공 가능",
     ],
-    color: "bg-gradient-to-br from-accent/80 to-accent/60",
+    color: "bg-gradient-to-br from-cyan-500 to-blue-500",
   },
 ];
 
 export function InstallSection() {
   return (
-    <section className="py-20 bg-background">
+    <section className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold text-primary mb-4">

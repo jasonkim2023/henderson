@@ -3,13 +3,13 @@ import { KakaoButton } from "@/components/common/KakaoButton";
 
 export function HeroSection() {
   return (
-    <section className="min-h-screen bg-primary flex items-center justify-center relative overflow-hidden">
+    <section className="min-h-screen bg-gradient-to-br from-white via-blue-50 to-blue-100 flex items-center justify-center relative overflow-hidden">
       {/* 배경 그래디언트 */}
-      <div className="absolute inset-0 opacity-10">
+      <div className="absolute inset-0 opacity-20">
         <div
           className="absolute inset-0"
           style={{
-            background: "radial-gradient(circle at 30% 50%, #FFD700 0%, transparent 50%), radial-gradient(circle at 70% 70%, #888888 0%, transparent 50%)",
+            background: "radial-gradient(circle at 20% 30%, #4F46E5 0%, transparent 40%), radial-gradient(circle at 80% 80%, #06B6D4 0%, transparent 50%)",
           }}
         />
       </div>

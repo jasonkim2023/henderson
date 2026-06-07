@@ -9,14 +9,14 @@ interface MobileMenuProps {
 
 export function MobileMenu({ items, onClose }: MobileMenuProps) {
   return (
-    <div className="fixed inset-0 top-16 z-30 bg-primary md:hidden">
+    <div className="fixed inset-0 top-16 z-30 bg-white/95 backdrop-blur md:hidden">
       <nav className="flex flex-col gap-1 p-4">
         {items.map((item) => (
           <Link
             key={item.href}
             href={item.href}
             onClick={onClose}
-            className="block px-4 py-3 text-primary-foreground hover:bg-primary-foreground/10 rounded-lg transition-colors font-medium"
+            className="block px-4 py-3 text-primary hover:bg-blue-50 rounded-lg transition-colors font-medium"
           >
             {item.label}
           </Link>
