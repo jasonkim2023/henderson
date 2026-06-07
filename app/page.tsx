@@ -4,7 +4,6 @@ import { ProductsSection } from "@/components/home/ProductsSection";
 import { WhySection } from "@/components/home/WhySection";
 import { InstallSection } from "@/components/home/InstallSection";
 import { CTASection } from "@/components/home/CTASection";
-import { KakaoButton } from "@/components/common/KakaoButton";
 
 export default function Home() {
   return (
@@ -15,7 +14,6 @@ export default function Home() {
       <WhySection />
       <InstallSection />
       <CTASection />
-      <KakaoButton variant="floating" />
     </main>
   );
 }
