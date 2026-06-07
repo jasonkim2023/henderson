@@ -25,6 +25,38 @@ export function HeroSection() {
             프리미엄 사각 싱크볼 헨더슨. SUS304 스테인리스와 언더마운트 설계로 완성한 모던 주방.
           </p>
 
+          {/* 브랜드 철학 */}
+          <div className="mb-8 space-y-3 text-sm text-primary-foreground/85">
+            <div className="flex items-start gap-3">
+              <span className="text-accent font-bold text-lg flex-shrink-0">✓</span>
+              <div>
+                <p className="font-semibold text-primary-foreground">Design Philosophy</p>
+                <p className="text-xs opacity-75">직선으로 정의된 미니멀한 디자인</p>
+              </div>
+            </div>
+            <div className="flex items-start gap-3">
+              <span className="text-accent font-bold text-lg flex-shrink-0">✓</span>
+              <div>
+                <p className="font-semibold text-primary-foreground">Functional Design</p>
+                <p className="text-xs opacity-75">생활에 맞춘 실용적인 기능성</p>
+              </div>
+            </div>
+            <div className="flex items-start gap-3">
+              <span className="text-accent font-bold text-lg flex-shrink-0">✓</span>
+              <div>
+                <p className="font-semibold text-primary-foreground">Green Design</p>
+                <p className="text-xs opacity-75">환경을 배려한 지속 가능한 제조</p>
+              </div>
+            </div>
+            <div className="flex items-start gap-3">
+              <span className="text-accent font-bold text-lg flex-shrink-0">✓</span>
+              <div>
+                <p className="font-semibold text-primary-foreground">Leadership & Responsibility</p>
+                <p className="text-xs opacity-75">기술 혁신과 고객 책임</p>
+              </div>
+            </div>
+          </div>
+
           {/* CTA 버튼 */}
           <div className="flex flex-col sm:flex-row gap-4">
             <Link
