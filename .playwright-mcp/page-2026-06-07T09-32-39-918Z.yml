@@ -1,0 +1,167 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "HENDERSON" [ref=e5] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e6]:
+        - link "홈" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - link "브랜드" [ref=e8] [cursor=pointer]:
+          - /url: /brand
+        - link "제품" [ref=e9] [cursor=pointer]:
+          - /url: /products
+        - link "설치방법" [ref=e10] [cursor=pointer]:
+          - /url: /install
+        - link "서비스" [ref=e11] [cursor=pointer]:
+          - /url: /service
+        - link "상담문의" [ref=e12] [cursor=pointer]:
+          - /url: /contact
+  - main [ref=e13]:
+    - generic [ref=e15]:
+      - heading "서비스 & 고객지원" [level=1] [ref=e16]
+      - paragraph [ref=e17]: 헨더슨은 구매 후에도 평생 고객을 지원합니다.
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: 1년
+          - heading "무상 A/S 기간" [level=3] [ref=e23]
+          - paragraph [ref=e24]: 구매 후 1년 이내 제조 결함에 대해 무상 수리 및 교체
+        - generic [ref=e25]:
+          - generic [ref=e26]: 24/7
+          - heading "상담 가능" [level=3] [ref=e27]
+          - paragraph [ref=e28]: 카카오톡 비즈 채널을 통해 언제든지 상담 신청 가능
+        - generic [ref=e29]:
+          - generic [ref=e30]: 10+
+          - heading "년 수명 보증" [level=3] [ref=e31]
+          - paragraph [ref=e32]: 적절한 관리 시 10년 이상의 제품 수명 보장
+      - generic [ref=e33]:
+        - heading "A/S 신청 절차" [level=2] [ref=e34]
+        - generic [ref=e35]:
+          - generic [ref=e36]:
+            - generic [ref=e37]: "1"
+            - generic [ref=e38]:
+              - heading "카카오톡 상담" [level=3] [ref=e39]
+              - paragraph [ref=e40]: 헨더슨 카카오톡 채널에서 A/S 신청
+          - generic [ref=e41]:
+            - generic [ref=e42]: "2"
+            - generic [ref=e43]:
+              - heading "문제 진단" [level=3] [ref=e44]
+              - paragraph [ref=e45]: 전문가가 문제 상황을 파악합니다
+          - generic [ref=e46]:
+            - generic [ref=e47]: "3"
+            - generic [ref=e48]:
+              - heading "방문 또는 수거" [level=3] [ref=e49]
+              - paragraph [ref=e50]: 필요에 따라 현장 방문 또는 제품 수거
+          - generic [ref=e51]:
+            - generic [ref=e52]: "4"
+            - generic [ref=e53]:
+              - heading "수리 또는 교체" [level=3] [ref=e54]
+              - paragraph [ref=e55]: 무상 수리 또는 교체 진행
+          - generic [ref=e56]:
+            - generic [ref=e57]: "5"
+            - generic [ref=e58]:
+              - heading "완료 및 점검" [level=3] [ref=e59]
+              - paragraph [ref=e60]: 정상 작동 확인 후 완료
+      - generic [ref=e61]:
+        - heading "💡 장기 사용을 위한 팁" [level=2] [ref=e62]
+        - list [ref=e63]:
+          - listitem [ref=e64]:
+            - generic [ref=e65]: ✓
+            - generic [ref=e66]: 매일 사용 후 부드러운 천으로 물기를 닦아주세요
+          - listitem [ref=e67]:
+            - generic [ref=e68]: ✓
+            - generic [ref=e69]: 강한 산성·알칼리성 물질의 장시간 접촉을 피하세요
+          - listitem [ref=e70]:
+            - generic [ref=e71]: ✓
+            - generic [ref=e72]: 금속 스크래치를 최소화하기 위해 부드러운 도구만 사용하세요
+          - listitem [ref=e73]:
+            - generic [ref=e74]: ✓
+            - generic [ref=e75]: 주 1회 정도 중성세제로 가볍게 청소해주세요
+          - listitem [ref=e76]:
+            - generic [ref=e77]: ✓
+            - generic [ref=e78]: 배수구와 방진 패드를 정기적으로 확인하세요
+    - generic [ref=e80]:
+      - heading "자주 묻는 질문" [level=2] [ref=e81]
+      - generic [ref=e82]:
+        - group [ref=e83]:
+          - generic "Q. 사각 싱크볼과 라운드 싱크볼의 차이는? ▼" [ref=e84] [cursor=pointer]:
+            - generic [ref=e85]: Q. 사각 싱크볼과 라운드 싱크볼의 차이는?
+            - generic [ref=e86]: ▼
+        - group [ref=e87]:
+          - generic "Q. 헨더슨 싱크볼은 언제 교체해야 하나요? ▼" [ref=e88] [cursor=pointer]:
+            - generic [ref=e89]: Q. 헨더슨 싱크볼은 언제 교체해야 하나요?
+            - generic [ref=e90]: ▼
+        - group [ref=e91]:
+          - generic "Q. 언더마운트와 인셋의 차이는? ▼" [ref=e92] [cursor=pointer]:
+            - generic [ref=e93]: Q. 언더마운트와 인셋의 차이는?
+            - generic [ref=e94]: ▼
+        - group [ref=e95]:
+          - generic "Q. 설치 비용은 별도인가요? ▼" [ref=e96] [cursor=pointer]:
+            - generic [ref=e97]: Q. 설치 비용은 별도인가요?
+            - generic [ref=e98]: ▼
+        - group [ref=e99]:
+          - generic "Q. 헨더슨 싱크볼의 소음은 어느 정도인가요? ▼" [ref=e100] [cursor=pointer]:
+            - generic [ref=e101]: Q. 헨더슨 싱크볼의 소음은 어느 정도인가요?
+            - generic [ref=e102]: ▼
+        - group [ref=e103]:
+          - generic "Q. 일반 화강암/대리석 상판과 호환되나요? ▼" [ref=e104] [cursor=pointer]:
+            - generic [ref=e105]: Q. 일반 화강암/대리석 상판과 호환되나요?
+            - generic [ref=e106]: ▼
+        - group [ref=e107]:
+          - generic "Q. 스크래치는 잘 생기지 않나요? ▼" [ref=e108] [cursor=pointer]:
+            - generic [ref=e109]: Q. 스크래치는 잘 생기지 않나요?
+            - generic [ref=e110]: ▼
+        - group [ref=e111]:
+          - generic "Q. A/S는 어떻게 받나요? ▼" [ref=e112] [cursor=pointer]:
+            - generic [ref=e113]: Q. A/S는 어떻게 받나요?
+            - generic [ref=e114]: ▼
+        - group [ref=e115]:
+          - generic "Q. 기존 싱크볼 교체할 때 추가 공사는 필요한가요? ▼" [ref=e116] [cursor=pointer]:
+            - generic [ref=e117]: Q. 기존 싱크볼 교체할 때 추가 공사는 필요한가요?
+            - generic [ref=e118]: ▼
+        - group [ref=e119]:
+          - generic "Q. 국내 제조 제품인가요? ▼" [ref=e120] [cursor=pointer]:
+            - generic [ref=e121]: Q. 국내 제조 제품인가요?
+            - generic [ref=e122]: ▼
+  - contentinfo [ref=e123]:
+    - generic [ref=e124]:
+      - generic [ref=e125]:
+        - generic [ref=e126]:
+          - heading "HENDERSON" [level=3] [ref=e127]
+          - paragraph [ref=e128]: 프리미엘 사각 싱크볼 전문 브랜드
+        - generic [ref=e129]:
+          - heading "빠른 링크" [level=4] [ref=e130]
+          - list [ref=e131]:
+            - listitem [ref=e132]:
+              - link "제품 보기" [ref=e133] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=e134]:
+              - link "브랜드 소개" [ref=e135] [cursor=pointer]:
+                - /url: /brand
+            - listitem [ref=e136]:
+              - link "설치 가이드" [ref=e137] [cursor=pointer]:
+                - /url: /install
+            - listitem [ref=e138]:
+              - link "A/S & FAQ" [ref=e139] [cursor=pointer]:
+                - /url: /service
+        - generic [ref=e140]:
+          - heading "상담 문의" [level=4] [ref=e141]
+          - link "카카오톡 상담" [ref=e142] [cursor=pointer]:
+            - /url: https://pf.kakao.com/_xxxxxG/chat
+            - img [ref=e143]
+            - text: 카카오톡 상담
+      - generic [ref=e145]:
+        - generic [ref=e146]:
+          - generic [ref=e147]:
+            - paragraph [ref=e148]: 상호명
+            - paragraph [ref=e149]: 주식회사 에이블
+          - generic [ref=e150]:
+            - paragraph [ref=e151]: 본사
+            - paragraph [ref=e152]: 경기도 고양시 덕산로 246, 다동
+        - generic [ref=e153]:
+          - paragraph [ref=e154]: 사업자등록번호
+          - paragraph [ref=e155]: 758-86-00160
+      - paragraph [ref=e157]: © 2026 HENDERSON. All rights reserved.
+  - button "Open Next.js Dev Tools" [ref=e163] [cursor=pointer]:
+    - img [ref=e164]
+  - alert [ref=e167]

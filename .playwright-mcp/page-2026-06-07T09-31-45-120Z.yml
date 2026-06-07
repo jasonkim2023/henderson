@@ -1,0 +1,90 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "Starter" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: Starter
+      - navigation [ref=e8]:
+        - link "홈" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - link "소개" [ref=e10] [cursor=pointer]:
+          - /url: /about
+        - link "블로그":
+          - /url: /blog
+  - main [ref=e11]:
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - heading "최신 웹 스타터킷" [level=1] [ref=e16]
+        - paragraph [ref=e17]: Next.js 16, React 19, Tailwind CSS v4로 구축한 모던 웹 개발 스타터킷입니다. 빠르게 시작하세요.
+      - generic [ref=e18]:
+        - link "기능 보기" [ref=e19] [cursor=pointer]:
+          - /url: "#features"
+        - link "더 알아보기" [ref=e20] [cursor=pointer]:
+          - /url: /about
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - heading "주요 기능" [level=2] [ref=e24]
+        - paragraph [ref=e25]: 이 스타터킷에 포함된 강력한 기능들을 살펴보세요.
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - img [ref=e28]
+          - heading "초고속 성능" [level=3] [ref=e30]
+          - paragraph [ref=e31]: Turbopack 기반의 번들러로 빛같은 빌드 속도와 HMR을 경험하세요.
+        - generic [ref=e32]:
+          - img [ref=e33]
+          - heading "TypeScript" [level=3] [ref=e35]
+          - paragraph [ref=e36]: 완전한 타입 안정성으로 버그를 조기에 발견하고 개발 생산성을 높이세요.
+        - generic [ref=e37]:
+          - img [ref=e38]
+          - heading "프로덕션 준비" [level=3] [ref=e43]
+          - paragraph [ref=e44]: SEO, 다크모드, 반응형 디자인 등 프로덕션 필수 기능이 미리 구성되어 있습니다.
+    - generic [ref=e47]:
+      - heading "지금 시작하세요" [level=2] [ref=e48]
+      - paragraph [ref=e49]: 이 스타터킷을 클론하여 당신의 다음 프로젝트를 시작해보세요.
+      - generic [ref=e50]:
+        - link "GitHub에서 보기" [ref=e51] [cursor=pointer]:
+          - /url: https://github.com
+        - link "문서 보기" [ref=e52] [cursor=pointer]:
+          - /url: "#features"
+  - contentinfo [ref=e53]:
+    - generic [ref=e54]:
+      - generic [ref=e55]:
+        - generic [ref=e56]:
+          - heading "Modern Web Starter" [level=3] [ref=e57]
+          - paragraph [ref=e58]: 최신 기술 스택으로 빠르게 웹 개발을 시작할 수 있는 스타터킷
+        - generic [ref=e59]:
+          - heading "제품" [level=4] [ref=e60]
+          - list [ref=e61]:
+            - listitem [ref=e62]:
+              - link "기능" [ref=e63] [cursor=pointer]:
+                - /url: /#features
+            - listitem [ref=e64]:
+              - link "가격" [ref=e65] [cursor=pointer]:
+                - /url: /#pricing
+        - generic [ref=e66]:
+          - heading "리소스" [level=4] [ref=e67]
+          - list [ref=e68]:
+            - listitem [ref=e69]:
+              - link "문서" [ref=e70] [cursor=pointer]:
+                - /url: /docs
+            - listitem [ref=e71]:
+              - link "API" [ref=e72] [cursor=pointer]:
+                - /url: /api
+        - generic [ref=e73]:
+          - heading "회사" [level=4] [ref=e74]
+          - list [ref=e75]:
+            - listitem [ref=e76]:
+              - link "소개" [ref=e77] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e78]:
+              - link "블로그" [ref=e79] [cursor=pointer]:
+                - /url: /blog
+      - generic [ref=e80]:
+        - paragraph [ref=e81]: © 2024 Modern Web Starter. 모든 권리 보유.
+        - generic [ref=e82]:
+          - link "GitHub" [ref=e83] [cursor=pointer]:
+            - /url: https://github.com
+          - link "Twitter" [ref=e84] [cursor=pointer]:
+            - /url: https://twitter.com
+  - button "Open Next.js Dev Tools" [ref=e90] [cursor=pointer]:
+    - img [ref=e91]

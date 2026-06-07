@@ -1,0 +1,129 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "HENDERSON" [ref=e5] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e6]:
+        - link "홈" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - link "브랜드" [ref=e8] [cursor=pointer]:
+          - /url: /brand
+        - link "제품" [ref=e9] [cursor=pointer]:
+          - /url: /products
+        - link "설치방법" [ref=e10] [cursor=pointer]:
+          - /url: /install
+        - link "서비스" [ref=e11] [cursor=pointer]:
+          - /url: /service
+        - link "상담문의" [ref=e12] [cursor=pointer]:
+          - /url: /contact
+  - main [ref=e13]:
+    - link "제품 목록으로" [ref=e16] [cursor=pointer]:
+      - /url: /products
+      - img [ref=e17]
+      - text: 제품 목록으로
+    - generic [ref=e23]:
+      - generic [ref=e25]: 언더마운트
+      - heading "헨더슨 SQ-800" [level=1] [ref=e26]
+      - paragraph [ref=e27]: "모델명: SQ-800"
+      - paragraph [ref=e28]: 헨더슨의 최고급 사각 싱크볼. SUS304 최고 등급 스테인리스로 제작되었으며, 특수 방진 패드로 설거지 소음을 거의 완벽하게 차단합니다. 넓은 내부 공간으로 대형 조리기구 세척도 용이합니다.
+      - generic [ref=e29]:
+        - heading "제품 사양" [level=3] [ref=e30]
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - paragraph [ref=e33]: 크기
+            - paragraph [ref=e34]: 800 × 450 × 215mm
+          - generic [ref=e35]:
+            - paragraph [ref=e36]: 소재
+            - paragraph [ref=e37]: SUS304 스테인리스
+          - generic [ref=e38]:
+            - paragraph [ref=e39]: 깊이
+            - paragraph [ref=e40]: 215mm
+          - generic [ref=e41]:
+            - paragraph [ref=e42]: 두께
+            - paragraph [ref=e43]: 3.2mm
+      - generic [ref=e44]:
+        - heading "주요 특징" [level=3] [ref=e45]
+        - list [ref=e46]:
+          - listitem [ref=e47]:
+            - img [ref=e48]
+            - generic [ref=e50]: 플래그십 모델
+          - listitem [ref=e51]:
+            - img [ref=e52]
+            - generic [ref=e54]: SUS304 스테인리스 3.2mm
+          - listitem [ref=e55]:
+            - img [ref=e56]
+            - generic [ref=e58]: 완벽한 소음 차단
+          - listitem [ref=e59]:
+            - img [ref=e60]
+            - generic [ref=e62]: 언더마운트 설치
+      - generic [ref=e63]:
+        - paragraph [ref=e64]: 예상 가격 (부가세 미포함)
+        - paragraph [ref=e65]: ₩480,000
+        - paragraph [ref=e66]: "* 실제 판매가는 협력사별로 상이할 수 있습니다. 상담을 통해 정확한 가격을 확인하세요."
+        - link "카카오톡 상담" [ref=e67] [cursor=pointer]:
+          - /url: https://pf.kakao.com/_xxxxxG/chat
+          - img [ref=e68]
+          - text: 카카오톡 상담
+      - generic [ref=e70]:
+        - heading "🔇 소음 감소" [level=4] [ref=e71]
+        - paragraph [ref=e72]: 방음 패드 + 언더코팅
+    - generic [ref=e74]:
+      - heading "다른 제품들" [level=2] [ref=e75]
+      - generic [ref=e76]:
+        - link "헨더슨 SQ-700 SQ-700" [ref=e77] [cursor=pointer]:
+          - /url: /products/sq-700
+          - generic [ref=e79]:
+            - heading "헨더슨 SQ-700" [level=3] [ref=e80]
+            - paragraph [ref=e81]: SQ-700
+        - link "헨더슨 SQ-600 SQ-600" [ref=e82] [cursor=pointer]:
+          - /url: /products/sq-600
+          - generic [ref=e84]:
+            - heading "헨더슨 SQ-600" [level=3] [ref=e85]
+            - paragraph [ref=e86]: SQ-600
+        - link "헨더슨 SQ-780D (더블) SQ-780D" [ref=e87] [cursor=pointer]:
+          - /url: /products/sq-780d
+          - generic [ref=e89]:
+            - heading "헨더슨 SQ-780D (더블)" [level=3] [ref=e90]
+            - paragraph [ref=e91]: SQ-780D
+  - contentinfo [ref=e92]:
+    - generic [ref=e93]:
+      - generic [ref=e94]:
+        - generic [ref=e95]:
+          - heading "HENDERSON" [level=3] [ref=e96]
+          - paragraph [ref=e97]: 프리미엘 사각 싱크볼 전문 브랜드
+        - generic [ref=e98]:
+          - heading "빠른 링크" [level=4] [ref=e99]
+          - list [ref=e100]:
+            - listitem [ref=e101]:
+              - link "제품 보기" [ref=e102] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=e103]:
+              - link "브랜드 소개" [ref=e104] [cursor=pointer]:
+                - /url: /brand
+            - listitem [ref=e105]:
+              - link "설치 가이드" [ref=e106] [cursor=pointer]:
+                - /url: /install
+            - listitem [ref=e107]:
+              - link "A/S & FAQ" [ref=e108] [cursor=pointer]:
+                - /url: /service
+        - generic [ref=e109]:
+          - heading "상담 문의" [level=4] [ref=e110]
+          - link "카카오톡 상담" [ref=e111] [cursor=pointer]:
+            - /url: https://pf.kakao.com/_xxxxxG/chat
+            - img [ref=e112]
+            - text: 카카오톡 상담
+      - generic [ref=e114]:
+        - generic [ref=e115]:
+          - generic [ref=e116]:
+            - paragraph [ref=e117]: 상호명
+            - paragraph [ref=e118]: 주식회사 에이블
+          - generic [ref=e119]:
+            - paragraph [ref=e120]: 본사
+            - paragraph [ref=e121]: 경기도 고양시 덕산로 246, 다동
+        - generic [ref=e122]:
+          - paragraph [ref=e123]: 사업자등록번호
+          - paragraph [ref=e124]: 758-86-00160
+      - paragraph [ref=e126]: © 2026 HENDERSON. All rights reserved.
+  - button "Open Next.js Dev Tools" [ref=e132] [cursor=pointer]:
+    - img [ref=e133]
+  - alert [ref=e136]

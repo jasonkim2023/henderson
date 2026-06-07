@@ -1,0 +1,184 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "HENDERSON" [ref=e5] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e6]:
+        - link "홈" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - link "브랜드" [ref=e8] [cursor=pointer]:
+          - /url: /brand
+        - link "제품" [ref=e9] [cursor=pointer]:
+          - /url: /products
+        - link "설치방법" [ref=e10] [cursor=pointer]:
+          - /url: /install
+        - link "서비스" [ref=e11] [cursor=pointer]:
+          - /url: /service
+        - link "상담문의" [ref=e12] [cursor=pointer]:
+          - /url: /contact
+  - main [ref=e13]:
+    - generic [ref=e15]:
+      - heading "설치 가이드" [level=1] [ref=e16]
+      - paragraph [ref=e17]: 당신의 주방에 맞는 최적의 설치 방법을 안내합니다.
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - heading "언더마운트 (Undermount)" [level=2] [ref=e22]
+          - paragraph [ref=e23]: 싱크볼을 상판 아래에 설치하는 방식으로, 고급스러운 느낌과 뛰어난 기능성을 자랑합니다.
+          - heading "📍 장점" [level=3] [ref=e24]
+          - list [ref=e25]:
+            - listitem [ref=e26]:
+              - generic [ref=e27]: ✓
+              - generic [ref=e28]: 깔끔하고 일체감 있는 외관
+            - listitem [ref=e29]:
+              - generic [ref=e30]: ✓
+              - generic [ref=e31]: 음식물을 직접 상판에서 쓸어 내릴 수 있음
+            - listitem [ref=e32]:
+              - generic [ref=e33]: ✓
+              - generic [ref=e34]: 세련되고 프리미엄한 느낌
+            - listitem [ref=e35]:
+              - generic [ref=e36]: ✓
+              - generic [ref=e37]: 청소가 간편함
+            - listitem [ref=e38]:
+              - generic [ref=e39]: ✓
+              - generic [ref=e40]: 상판과 싱크볼 사이에 틈이 없음
+          - heading "⚠️ 고려사항" [level=3] [ref=e41]
+          - list [ref=e42]:
+            - listitem [ref=e43]:
+              - generic [ref=e44]: "!"
+              - generic [ref=e45]: 시공 난이도가 높음
+            - listitem [ref=e46]:
+              - generic [ref=e47]: "!"
+              - generic [ref=e48]: 설치 비용이 더 높음 (약 50만원)
+            - listitem [ref=e49]:
+              - generic [ref=e50]: "!"
+              - generic [ref=e51]: 기존 인셋에서 언더마운트로 변경 시 상판 개수정 필요
+            - listitem [ref=e52]:
+              - generic [ref=e53]: "!"
+              - generic [ref=e54]: 천연석 상판 적합성 확인 필요
+        - generic [ref=e55]:
+          - heading "인셋 (Overmount)" [level=2] [ref=e56]
+          - paragraph [ref=e57]: 싱크볼을 상판 위에 올려 설치하는 가장 일반적인 방식입니다.
+          - heading "📍 장점" [level=3] [ref=e58]
+          - list [ref=e59]:
+            - listitem [ref=e60]:
+              - generic [ref=e61]: ✓
+              - generic [ref=e62]: 시공이 매우 간편함
+            - listitem [ref=e63]:
+              - generic [ref=e64]: ✓
+              - generic [ref=e65]: 설치 비용이 저렴함 (약 30만원)
+            - listitem [ref=e66]:
+              - generic [ref=e67]: ✓
+              - generic [ref=e68]: 대부분의 기존 주방과 호환됨
+            - listitem [ref=e69]:
+              - generic [ref=e70]: ✓
+              - generic [ref=e71]: 셀프 시공도 가능함
+            - listitem [ref=e72]:
+              - generic [ref=e73]: ✓
+              - generic [ref=e74]: 나중에 제거 및 교체가 쉬움
+          - heading "⚠️ 고려사항" [level=3] [ref=e75]
+          - list [ref=e76]:
+            - listitem [ref=e77]:
+              - generic [ref=e78]: "!"
+              - generic [ref=e79]: 상판과 싱크볼 사이에 틈이 생김
+            - listitem [ref=e80]:
+              - generic [ref=e81]: "!"
+              - generic [ref=e82]: 틈새에 물때가 쌓일 수 있음
+            - listitem [ref=e83]:
+              - generic [ref=e84]: "!"
+              - generic [ref=e85]: 비교적 덜 세련된 외관
+            - listitem [ref=e86]:
+              - generic [ref=e87]: "!"
+              - generic [ref=e88]: 정기적인 청소와 관리 필요
+      - generic [ref=e89]:
+        - heading "일반적인 설치 단계" [level=2] [ref=e90]
+        - generic [ref=e91]:
+          - generic [ref=e92]:
+            - generic [ref=e93]: "1"
+            - generic [ref=e94]:
+              - heading "상담 및 측정" [level=3] [ref=e95]
+              - paragraph [ref=e96]: 카카오톡 상담을 통해 현장 방문 측정을 예약합니다.
+          - generic [ref=e97]:
+            - generic [ref=e98]: "2"
+            - generic [ref=e99]:
+              - heading "제품 선택 및 주문" [level=3] [ref=e100]
+              - paragraph [ref=e101]: 측정 결과에 따라 적합한 모델과 설치 방식을 선택하고 주문합니다.
+          - generic [ref=e102]:
+            - generic [ref=e103]: "3"
+            - generic [ref=e104]:
+              - heading "시공 준비" [level=3] [ref=e105]
+              - paragraph [ref=e106]: 제품 도착 후 전문 시공업체와 시공 일정을 조율합니다.
+          - generic [ref=e107]:
+            - generic [ref=e108]: "4"
+            - generic [ref=e109]:
+              - heading "설치 시공" [level=3] [ref=e110]
+              - paragraph [ref=e111]: 전문 시공업체에 의해 2-4시간 내에 설치가 완료됩니다.
+          - generic [ref=e112]:
+            - generic [ref=e113]: "5"
+            - generic [ref=e114]:
+              - heading "설치 완료 및 점검" [level=3] [ref=e115]
+              - paragraph [ref=e116]: 설치 완료 후 정상 작동 여부를 확인하고 사용 방법을 안내합니다.
+    - generic [ref=e118]:
+      - heading "설치 관련 자주 묻는 질문" [level=2] [ref=e119]
+      - generic [ref=e120]:
+        - generic [ref=e121]:
+          - heading "Q. 기존 싱크볼 제거 비용은 별도인가요?" [level=3] [ref=e122]
+          - paragraph [ref=e123]: A. 네, 기존 싱크볼 제거는 보통 20-30만원의 추가 비용이 발생합니다. 정확한 비용은 상담 시 안내드립니다.
+        - generic [ref=e124]:
+          - heading "Q. 설치 후 AS는 어떻게 받나요?" [level=3] [ref=e125]
+          - paragraph [ref=e126]: A. 구매 후 1년 내 제조 결함에 대해 무상 수리 및 교체 서비스를 제공합니다. 이후에는 유상으로 대응합니다.
+        - generic [ref=e127]:
+          - heading "Q. 천연석 상판이 아닌데 설치 가능한가요?" [level=3] [ref=e128]
+          - paragraph [ref=e129]: A. 네, 인테리어 상판, 포리머 상판 등 대부분의 상판재에 설치 가능합니다. 다만 스티로폼이나 일부 특수재는 상담이 필요합니다.
+        - generic [ref=e130]:
+          - heading "Q. 설치 후 물이 새면 어떻게 하나요?" [level=3] [ref=e131]
+          - paragraph [ref=e132]: A. 인셋 방식에서 물이 새는 경우 실란트 재시공으로 해결 가능합니다. A/S 신청 시 무상으로 진행합니다.
+    - generic [ref=e134]:
+      - heading "설치 상담을 원하시나요?" [level=2] [ref=e135]
+      - paragraph [ref=e136]: 현장 측정부터 시공까지, 저희가 모두 도와드립니다.
+      - link "카카오톡 상담" [ref=e137] [cursor=pointer]:
+        - /url: https://pf.kakao.com/_xxxxxG/chat
+        - img [ref=e138]
+        - text: 카카오톡 상담
+  - contentinfo [ref=e140]:
+    - generic [ref=e141]:
+      - generic [ref=e142]:
+        - generic [ref=e143]:
+          - heading "HENDERSON" [level=3] [ref=e144]
+          - paragraph [ref=e145]: 프리미엘 사각 싱크볼 전문 브랜드
+        - generic [ref=e146]:
+          - heading "빠른 링크" [level=4] [ref=e147]
+          - list [ref=e148]:
+            - listitem [ref=e149]:
+              - link "제품 보기" [ref=e150] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=e151]:
+              - link "브랜드 소개" [ref=e152] [cursor=pointer]:
+                - /url: /brand
+            - listitem [ref=e153]:
+              - link "설치 가이드" [ref=e154] [cursor=pointer]:
+                - /url: /install
+            - listitem [ref=e155]:
+              - link "A/S & FAQ" [ref=e156] [cursor=pointer]:
+                - /url: /service
+        - generic [ref=e157]:
+          - heading "상담 문의" [level=4] [ref=e158]
+          - link "카카오톡 상담" [ref=e159] [cursor=pointer]:
+            - /url: https://pf.kakao.com/_xxxxxG/chat
+            - img [ref=e160]
+            - text: 카카오톡 상담
+      - generic [ref=e162]:
+        - generic [ref=e163]:
+          - generic [ref=e164]:
+            - paragraph [ref=e165]: 상호명
+            - paragraph [ref=e166]: 주식회사 에이블
+          - generic [ref=e167]:
+            - paragraph [ref=e168]: 본사
+            - paragraph [ref=e169]: 경기도 고양시 덕산로 246, 다동
+        - generic [ref=e170]:
+          - paragraph [ref=e171]: 사업자등록번호
+          - paragraph [ref=e172]: 758-86-00160
+      - paragraph [ref=e174]: © 2026 HENDERSON. All rights reserved.
+  - button "Open Next.js Dev Tools" [ref=e180] [cursor=pointer]:
+    - img [ref=e181]
+  - alert [ref=e184]

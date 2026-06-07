@@ -1,0 +1,174 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "HENDERSON" [ref=e5] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e6]:
+        - link "홈" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - link "브랜드" [ref=e8] [cursor=pointer]:
+          - /url: /brand
+        - link "제품" [ref=e9] [cursor=pointer]:
+          - /url: /products
+        - link "설치방법" [ref=e10] [cursor=pointer]:
+          - /url: /install
+        - link "서비스" [ref=e11] [cursor=pointer]:
+          - /url: /service
+        - link "상담문의" [ref=e12] [cursor=pointer]:
+          - /url: /contact
+  - main [ref=e13]:
+    - generic [ref=e15]:
+      - heading "전체 제품 라인업" [level=1] [ref=e16]
+      - paragraph [ref=e17]: 당신의 주방 크기와 스타일에 맞는 완벽한 싱크볼을 찾아보세요.
+    - generic [ref=e20]:
+      - link "언더마운트 헨더슨 SQ-800 SQ-800 800 × 450 × 215mm • 플래그십 모델 • SUS304 스테인리스 3.2mm ₩480,000 상세보기" [ref=e21] [cursor=pointer]:
+        - /url: /products/sq-800
+        - generic [ref=e22]:
+          - generic [ref=e25]: 언더마운트
+          - generic [ref=e26]:
+            - heading "헨더슨 SQ-800" [level=3] [ref=e27]
+            - paragraph [ref=e28]: SQ-800
+            - paragraph [ref=e29]: 800 × 450 × 215mm
+            - list [ref=e30]:
+              - listitem [ref=e31]: • 플래그십 모델
+              - listitem [ref=e32]: • SUS304 스테인리스 3.2mm
+            - paragraph [ref=e33]: ₩480,000
+          - button "상세보기" [ref=e35]:
+            - text: 상세보기
+            - img [ref=e36]
+      - link "언더마운트 헨더슨 SQ-700 SQ-700 700 × 430 × 210mm • 베스트셀러 • SUS304 스테인리스 2.8mm ₩380,000 상세보기" [ref=e38] [cursor=pointer]:
+        - /url: /products/sq-700
+        - generic [ref=e39]:
+          - generic [ref=e42]: 언더마운트
+          - generic [ref=e43]:
+            - heading "헨더슨 SQ-700" [level=3] [ref=e44]
+            - paragraph [ref=e45]: SQ-700
+            - paragraph [ref=e46]: 700 × 430 × 210mm
+            - list [ref=e47]:
+              - listitem [ref=e48]: • 베스트셀러
+              - listitem [ref=e49]: • SUS304 스테인리스 2.8mm
+            - paragraph [ref=e50]: ₩380,000
+          - button "상세보기" [ref=e52]:
+            - text: 상세보기
+            - img [ref=e53]
+      - link "언더마운트 헨더슨 SQ-600 SQ-600 600 × 420 × 205mm • 언더마운트 & 인셋 겸용 • SUS304 스테인리스 2.5mm ₩320,000 상세보기" [ref=e55] [cursor=pointer]:
+        - /url: /products/sq-600
+        - generic [ref=e56]:
+          - generic [ref=e59]: 언더마운트
+          - generic [ref=e60]:
+            - heading "헨더슨 SQ-600" [level=3] [ref=e61]
+            - paragraph [ref=e62]: SQ-600
+            - paragraph [ref=e63]: 600 × 420 × 205mm
+            - list [ref=e64]:
+              - listitem [ref=e65]: • 언더마운트 & 인셋 겸용
+              - listitem [ref=e66]: • SUS304 스테인리스 2.5mm
+            - paragraph [ref=e67]: ₩320,000
+          - button "상세보기" [ref=e69]:
+            - text: 상세보기
+            - img [ref=e70]
+      - link "더블 헨더슨 SQ-780D (더블) SQ-780D 780 × 430 × 210mm • 더블 보울 구조 • SUS304 스테인리스 2.8mm ₩520,000 상세보기" [ref=e72] [cursor=pointer]:
+        - /url: /products/sq-780d
+        - generic [ref=e73]:
+          - generic [ref=e76]: 더블
+          - generic [ref=e77]:
+            - heading "헨더슨 SQ-780D (더블)" [level=3] [ref=e78]
+            - paragraph [ref=e79]: SQ-780D
+            - paragraph [ref=e80]: 780 × 430 × 210mm
+            - list [ref=e81]:
+              - listitem [ref=e82]: • 더블 보울 구조
+              - listitem [ref=e83]: • SUS304 스테인리스 2.8mm
+            - paragraph [ref=e84]: ₩520,000
+          - button "상세보기" [ref=e86]:
+            - text: 상세보기
+            - img [ref=e87]
+      - link "인셋 헨더슨 SQ-500 SQ-500 500 × 400 × 200mm • 초소형 모델 • SUS304 스테인리스 2.3mm ₩250,000 상세보기" [ref=e89] [cursor=pointer]:
+        - /url: /products/sq-500
+        - generic [ref=e90]:
+          - generic [ref=e93]: 인셋
+          - generic [ref=e94]:
+            - heading "헨더슨 SQ-500" [level=3] [ref=e95]
+            - paragraph [ref=e96]: SQ-500
+            - paragraph [ref=e97]: 500 × 400 × 200mm
+            - list [ref=e98]:
+              - listitem [ref=e99]: • 초소형 모델
+              - listitem [ref=e100]: • SUS304 스테인리스 2.3mm
+            - paragraph [ref=e101]: ₩250,000
+          - button "상세보기" [ref=e103]:
+            - text: 상세보기
+            - img [ref=e104]
+      - link "언더마운트 헨더슨 SQ-PRO SQ-PRO 850 × 480 × 220mm • 프로 시리즈 • SUS304 스테인리스 3.5mm ₩580,000 상세보기" [ref=e106] [cursor=pointer]:
+        - /url: /products/sq-pro
+        - generic [ref=e107]:
+          - generic [ref=e110]: 언더마운트
+          - generic [ref=e111]:
+            - heading "헨더슨 SQ-PRO" [level=3] [ref=e112]
+            - paragraph [ref=e113]: SQ-PRO
+            - paragraph [ref=e114]: 850 × 480 × 220mm
+            - list [ref=e115]:
+              - listitem [ref=e116]: • 프로 시리즈
+              - listitem [ref=e117]: • SUS304 스테인리스 3.5mm
+            - paragraph [ref=e118]: ₩580,000
+          - button "상세보기" [ref=e120]:
+            - text: 상세보기
+            - img [ref=e121]
+    - generic [ref=e124]:
+      - heading "제품 선택 가이드" [level=2] [ref=e125]
+      - generic [ref=e126]:
+        - generic [ref=e127]:
+          - heading "🏠 가정용 표준 주방" [level=3] [ref=e128]
+          - paragraph [ref=e129]: 대부분의 한국 아파트와 주택 주방에 적합합니다.
+          - paragraph [ref=e130]: "추천: SQ-700 (베스트셀러) 또는 SQ-800 (프리미엄)"
+        - generic [ref=e131]:
+          - heading "🍳 많이 요리하는 가정" [level=3] [ref=e132]
+          - paragraph [ref=e133]: 대형 냄비, 에어프라이어 등을 자주 세척합니다.
+          - paragraph [ref=e134]: "추천: SQ-800 또는 SQ-780D (더블 보울)"
+        - generic [ref=e135]:
+          - heading "📐 좁은 공간의 주방" [level=3] [ref=e136]
+          - paragraph [ref=e137]: 원룸, 오피스텔, 작은 주방 공간입니다.
+          - paragraph [ref=e138]: "추천: SQ-600 또는 SQ-500"
+        - generic [ref=e139]:
+          - heading "🍽️ 상업용/카페" [level=3] [ref=e140]
+          - paragraph [ref=e141]: 하루 종일 많은 양의 세척이 필요합니다.
+          - paragraph [ref=e142]: "추천: SQ-PRO (프로 시리즈)"
+  - contentinfo [ref=e143]:
+    - generic [ref=e144]:
+      - generic [ref=e145]:
+        - generic [ref=e146]:
+          - heading "HENDERSON" [level=3] [ref=e147]
+          - paragraph [ref=e148]: 프리미엘 사각 싱크볼 전문 브랜드
+        - generic [ref=e149]:
+          - heading "빠른 링크" [level=4] [ref=e150]
+          - list [ref=e151]:
+            - listitem [ref=e152]:
+              - link "제품 보기" [ref=e153] [cursor=pointer]:
+                - /url: /products
+            - listitem [ref=e154]:
+              - link "브랜드 소개" [ref=e155] [cursor=pointer]:
+                - /url: /brand
+            - listitem [ref=e156]:
+              - link "설치 가이드" [ref=e157] [cursor=pointer]:
+                - /url: /install
+            - listitem [ref=e158]:
+              - link "A/S & FAQ" [ref=e159] [cursor=pointer]:
+                - /url: /service
+        - generic [ref=e160]:
+          - heading "상담 문의" [level=4] [ref=e161]
+          - link "카카오톡 상담" [ref=e162] [cursor=pointer]:
+            - /url: https://pf.kakao.com/_xxxxxG/chat
+            - img [ref=e163]
+            - text: 카카오톡 상담
+      - generic [ref=e165]:
+        - generic [ref=e166]:
+          - generic [ref=e167]:
+            - paragraph [ref=e168]: 상호명
+            - paragraph [ref=e169]: 주식회사 에이블
+          - generic [ref=e170]:
+            - paragraph [ref=e171]: 본사
+            - paragraph [ref=e172]: 경기도 고양시 덕산로 246, 다동
+        - generic [ref=e173]:
+          - paragraph [ref=e174]: 사업자등록번호
+          - paragraph [ref=e175]: 758-86-00160
+      - paragraph [ref=e177]: © 2026 HENDERSON. All rights reserved.
+  - button "Open Next.js Dev Tools" [ref=e183] [cursor=pointer]:
+    - img [ref=e184]
+  - alert [ref=e187]
